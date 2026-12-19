@@ -6,13 +6,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/paulapicolott/"><img height="28" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/ppicolott/UnrealGraphicsLab"><img height="28" src="https://img.shields.io/badge/Portfolio-UnrealGraphicsLab-F5B700?style=for-the-badge&logo=unrealengine&logoColor=white" alt="UnrealGraphicsLab"></a>
+  <a href="https://www.linkedin.com/in/paulapicolott/"><img height="24" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/ppicolott/UnrealGraphicsLab"><img height="24" src="https://img.shields.io/badge/Portfolio-UnrealGraphicsLab-F5B700?style=for-the-badge&logo=unrealengine&logoColor=white" alt="UnrealGraphicsLab"></a>
 </p>
 
 ---
 
-<img align="right" width="250" src="https://c.tenor.com/AlUkiGkR2j8AAAAM/new-game-ahagon-umiko-programming.gif" alt="Anime girl programming" />
+<img align="right" width="270" src="https://c.tenor.com/AlUkiGkR2j8AAAAM/new-game-ahagon-umiko-programming.gif" alt="Anime girl programming" />
 
 ### 👩‍💻 About me
 
@@ -21,6 +21,8 @@ I'm a Technical Artist and graphics engineer with four years of shipping Unity g
 - 🎮 Working at **Mega Cat Studios** on an unannounced PC title and on [Backyard Baseball](https://store.steampowered.com/app/3935020/Backyard_Baseball/)
 - 🧪 Building **[UnrealGraphicsLab](https://github.com/ppicolott/UnrealGraphicsLab)**, my Unreal Engine 5 lab in C++ and HLSL
 - ⚡ My favorite problems are the ones where something has to look right and run fast
+
+<br clear="right"/>
 
 ```csharp
 public class TechnicalArtist : MonoBehaviour
@@ -31,8 +33,6 @@ public class TechnicalArtist : MonoBehaviour
     string[] loves     = { "shaders", "compute", "profiling", "editor tools" };
 }
 ```
-
-<br clear="right"/>
 
 ### ✨ Featured · UnrealGraphicsLab
 
@@ -55,14 +55,14 @@ Holographic trading cards in Unreal Engine 5. Procedural rainbow foil with Voron
 ### 🛠️ Toolbox
 
 <p>
-  <img height="28" src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
-  <img height="28" src="https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine 5">
-  <img height="28" src="https://img.shields.io/badge/HLSL-5C2D91?style=for-the-badge&logoColor=white" alt="HLSL">
-  <img height="28" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logoColor=white" alt="C#">
-  <img height="28" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img height="28" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img height="28" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img height="28" src="https://img.shields.io/badge/RegEx-555555?style=for-the-badge&logoColor=white" alt="RegEx">
-  <img height="28" src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender">
-  <img height="28" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img height="24" src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
+  <img height="24" src="https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine 5">
+  <img height="24" src="https://img.shields.io/badge/HLSL-5C2D91?style=for-the-badge&logoColor=white" alt="HLSL">
+  <img height="24" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logoColor=white" alt="C#">
+  <img height="24" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img height="24" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img height="24" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img height="24" src="https://img.shields.io/badge/RegEx-555555?style=for-the-badge&logoColor=white" alt="RegEx">
+  <img height="24" src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender">
+  <img height="24" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
